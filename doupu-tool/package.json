@@ -1,0 +1,28 @@
+{
+  "name": "doupu-tool",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "preview": "vite preview",
+    "test:engine": "tsx scripts/test-engine.ts",
+    "test:perf": "tsx scripts/perf.ts",
+    "test:smoke": "tsx scripts/smoke.ts",
+    "test": "npm run typecheck && npm run test:engine && npm run test:smoke"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "puppeteer-core": "^26.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.0.3",
+    "vue-tsc": "^2.1.10"
+  }
+}
